@@ -57,7 +57,7 @@ class TranslationTest extends TestCase
     public function test_translatable_interface()
     {
         $translatable = new class implements TranslatableInterface {
-            public function trans(TranslatorInterface $translator, string $locale = null): string
+            public function trans(TranslatorInterface $translator, ?string $locale = null): string
             {
                 return 'custom';
             }
